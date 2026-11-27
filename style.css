@@ -1,0 +1,102 @@
+
+/* General page styling */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f8;
+    margin: 20px;
+    padding: 20px;
+}
+
+/* Main heading */
+h1 {
+    color: #1d3557;
+}
+
+/* Section styling */
+section {
+    background-color: white;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+}
+
+/* Form styling */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+input,
+select {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+/* Input focus selector */
+input:focus {
+    outline: 2px solid #457b9d;
+}
+
+/* Button styling */
+button {
+    background-color: #1d3557;
+    color: white;
+    padding: 12px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* Expense table styling */
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th,
+td {
+    border: 1px solid #ddd;
+    padding: 12px;
+    text-align: left;
+}
+
+/* Table header */
+thead {
+    background-color: #1d3557;
+    color: white;
+}
+
+/* Alternating table rows */
+tr:nth-child(even) {
+    background-color: #eaf1f8;
+}
+
+/* Table row hover effect */
+tbody tr:hover {
+    background-color: #d3e5f5;
+}
+
+/* Descendant selector */
+.expenses td {
+    color: #333;
+}
+
+/* Details section */
+details {
+    background-color: white;
+    padding: 15px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+}
+
+summary {
+    cursor: pointer;
+    font-weight: bold;
+}
+
+/* Video styling */
+iframe {
+    max-width: 100%;
+}
